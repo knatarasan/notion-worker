@@ -1,0 +1,38 @@
+2026-05-16 12:49:57 info: Congratulations, your extension "Embold" is now active!
+2026-05-16 12:49:57 info: ************* init ****************
+2026-05-16 12:49:57 info: tempDirectory : /Users/kannappannatarasan/.vscode/extensions/embold-vscode.embold-0.3.8/temp
+2026-05-16 12:50:00 info: Extraction complete for source: /Users/kannappannatarasan/.vscode/extensions/embold-vscode.embold-0.3.8/resources/embold-scanner-archive.zip, destination: /Users/kannappannatarasan/.vscode/extensions/embold-vscode.embold-0.3.8/temp
+2026-05-16 12:50:00 info: Extension installed on machine OS : darwin
+2026-05-16 12:50:00 info: Loading issues from local database on startup (checkbox unchecked)
+2026-05-16 12:50:00 info: Using emboldDBDir: /Users/kannappannatarasan/workspace/practice/notion/.embold
+2026-05-16 12:50:00 info: NO_PROXY set from VS Code http.noProxy: 
+2026-05-16 12:50:00 info: NODE_TLS_REJECT_UNAUTHORIZED not set (SSL verification enabled)
+2026-05-16 12:50:00 info: Using system certificates for SSL verification
+2026-05-16 12:50:00 info: [STARTUP] Processing 0 total issues from database
+2026-05-16 12:50:00 info: [STARTUP] Issues sorted by file path
+2026-05-16 12:50:00 info: [STARTUP] Complete - Processed: 0, Skipped: 0
+2026-05-16 12:50:00 info: Fetched the issues from DB
+2026-05-16 12:50:00 info: Java version installed on machine : 
+java version "22" 2024-03-19
+Java(TM) SE Runtime Environment (build 22+36-2370)
+Java HotSpot(TM) 64-Bit Server VM (build 22+36-2370, mixed mode, sharing)
+
+2026-05-16 12:50:00 info: Java installed on machine.
+2026-05-16 12:50:01 info: Embold extension version response:{"hasSupport":false,"version":"0.2.1","changeNotes":"<div> <p>Release Date: 30 Apr, 2025 <br><span>Bug fixes and improvements.</span></p> </div>"}
+2026-05-16 12:50:01 info: Current installed embold extension version : 0.3.8
+2026-05-16 12:50:01 info: Latest embold extension version on marketplace : 0.2.1
+2026-05-16 12:50:01 info: Current extension version: 0.3.8
+2026-05-16 12:50:01 info: Stored extension version: 0.3.8
+2026-05-16 12:50:01 info: No new installation or upgrade detected. Skipping plugin activation tracking.
+2026-05-16 13:17:54 info: Row(s) deleted
+2026-05-16 13:17:58 info: Row(s) deleted
+2026-05-16 13:19:16 info: Row(s) deleted
+2026-05-16 13:20:06 info: Row(s) deleted
+2026-05-16 13:20:35 info: Row(s) deleted
+2026-05-16 13:20:35 info: Row(s) deleted
+2026-05-16 13:20:35 info: Row(s) deleted
+2026-05-16 13:20:35 info: Row(s) deleted
+2026-05-16 13:21:04 info: Row(s) deleted
+2026-05-16 13:22:17 info: Row(s) deleted
+2026-05-16 13:22:17 info: Row(s) deleted
+2026-05-16 13:22:49 info: Row(s) deleted
